@@ -1,0 +1,6 @@
+build-debug
+build-release
+*.swp
+.DS_Store
+.idea
+.vscode
